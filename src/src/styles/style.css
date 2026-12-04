@@ -175,7 +175,7 @@ main nav{
 
 .container-movies{
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(6, 1fr);
     gap: 20px;
 }
 
@@ -207,5 +207,44 @@ main nav{
     display: flex;
     flex-direction: column;
     gap: 40px;
+}
+
+.differentions-card{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    background-color: var(--color-gray);
+    border-radius: 5px;
+    padding: 30px;
+}
+
+.differentions-card h3{
+    color: var(--color-foreground);
+    font-family: var(--font-title);
+    font-size: var(--font-size-h4);
+    font-weight: 400;
+}
+
+.differentions-card p{
+    color: var(--color-foreground);
+    font-size: var(--font-size-body);
+    font-family: var(--font-body);
+    font-weight: 400;
+    width: 214px;
+    text-align: center;
+}
+
+.differentions-container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+footer p{
+    text-align: center;
+    padding: 60px 0;
+    background-color: #000;
+    font-family: var(--font-foreground)
 
 }
