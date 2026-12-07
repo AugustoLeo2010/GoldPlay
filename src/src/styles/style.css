@@ -74,7 +74,7 @@ main{
     padding-left: 60px;
     gap: 20px;
     height: 80vh;
-    background-image: url(../assets/images/illustrationMain.svg);
+    background-image: url("../../assets/images/inicio.svg");
     background-repeat: no-repeat;
     background-size: cover;
     background-color: var(--color-black);
@@ -173,6 +173,30 @@ main nav{
     gap: 20px;
 }
 
+.section-movies{
+    display: flex;
+    justify-content: center;
+    background-color: var(--color-gray);
+    padding: 60px 0;
+}
+
+.section-movies-container{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.section-movies-container h2{
+    color: var(--color-foreground);
+    font-size: var(--font-size-h2);
+    font-family: var(--font-title);    
+    font-weight: 400;    
+}
+
+.section-movies-container h2 span{
+    color: var(--color-brand);
+}
+
 .container-movies{
     display: grid;
     grid-template-columns: repeat(6, 1fr);
@@ -241,10 +265,10 @@ main nav{
     gap: 20px;
 }
 
-footer p{
-    text-align: center;
+footer{
     padding: 60px 0;
+    text-align: center;
     background-color: #000;
+    color: var(--color-foreground);
     font-family: var(--font-foreground)
-
 }
